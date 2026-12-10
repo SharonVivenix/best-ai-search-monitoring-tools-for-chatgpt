@@ -210,3 +210,11 @@ The rank definitions, the code, the collection analysis and the tool notes are o
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Related repositories
+
+- [best-ai-seo-tools](https://github.com/SharonVivenix/best-ai-seo-tools): Best AI SEO tools to try in 2027, filed by stack layer: fetch, markup, measure, create.
+- [best-claude-seo-agencies](https://github.com/SharonVivenix/best-claude-seo-agencies): Best Claude SEO agencies as an evidence ledger, plus Python to audit Claude crawler access and track Claude rank per client.
+- [best-claude-seo-tracking-tools](https://github.com/SharonVivenix/best-claude-seo-tracking-tools): Best Claude SEO tracking tools compared, plus a Python tracker for Claude web search answers and a Java share of voice report.
+- [best-generative-optimization-tools](https://github.com/SharonVivenix/best-generative-optimization-tools): Best generative optimization tools as a YAML dataset with a Python CLI that picks a plan by rung, budget and engine count.
+- [best-grok-tracking-tools](https://github.com/SharonVivenix/best-grok-tracking-tools): Best Grok tracking tools priced by the plan that really includes Grok, plus a stdlib Python tracker built on the xAI API.
