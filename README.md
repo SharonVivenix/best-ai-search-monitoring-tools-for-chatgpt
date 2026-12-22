@@ -5,7 +5,7 @@
   </a>
 </p>
 
-ChatGPT has no results page, so there is no rank to read off a screen. What you can store is the answer text, and from the text you can compute a position. This repo compares the [best AI search monitoring tools for ChatGPT](https://aiclicks.io/blog/best-ai-search-monitoring-tools-for-chatgpt) by how each one collects that text, what it lets you pull back out, and which engines it reads, then ships the small Node library that turns a log of answers into rank, citation and stability numbers.
+ChatGPT has no results page, so there is no rank to read off a screen. What you can store is the answer text, and from the text you can compute a position. This repo compares the [best AI search monitoring tools for ChatGPT](https://aiclicks.io/) by how each one collects that text, what it lets you pull back out, and which engines it reads, then ships the small Node library that turns a log of answers into rank, citation and stability numbers.
 
 Every ChatGPT tracker is a loop around one record. A prompt goes out, an answer comes back, and the tool parses it. The dashboards differ in what they parse and how they collect, and those two choices decide whether the numbers on the chart mean anything. The code here has no dependencies, so you can run it on a log exported from any of the nine tools, or on answers you collect yourself.
 
