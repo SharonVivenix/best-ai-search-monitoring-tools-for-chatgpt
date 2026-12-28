@@ -213,6 +213,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Related repositories
 
+- [best-ai-optimization-tools](https://github.com/SharonVivenix/best-ai-optimization-tools): 22 AI visibility tools scored on a seven step loop, with a cheapest stack calculator.
 - [best-ai-seo-tools](https://github.com/SharonVivenix/best-ai-seo-tools): Best AI SEO tools to try in 2027, filed by stack layer: fetch, markup, measure, create.
 - [best-claude-seo-agencies](https://github.com/SharonVivenix/best-claude-seo-agencies): Best Claude SEO agencies as an evidence ledger, plus Python to audit Claude crawler access and track Claude rank per client.
 - [best-claude-seo-tracking-tools](https://github.com/SharonVivenix/best-claude-seo-tracking-tools): Best Claude SEO tracking tools compared, plus a Python tracker for Claude web search answers and a Java share of voice report.
