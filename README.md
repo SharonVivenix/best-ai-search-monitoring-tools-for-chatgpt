@@ -61,20 +61,20 @@ Matching is whole word and case insensitive, so `Alphabet` never counts as `Alph
 
 ## Comparison
 
-Entry plan facts only, checked against vendor pages in October 2026. `node render_table.mjs --check` fails when this table and `tools.json` disagree.
+Entry plan facts only, rechecked against vendor pages on 30 December, heading into 2027. SE Ranking showed euros on that visit, so its dollar figure is carried over. `node render_table.mjs --check` fails when this table and `tools.json` disagree.
 
 <!-- TABLE:START -->
 | Tool | Best for | Engines | Collection | Data access | Entry price | Trial |
 | --- | --- | --- | --- | --- | --- | --- |
 | [AIclicks](https://aiclicks.io) | Tracking plus content and outreach actions | ChatGPT, Perplexity, Gemini, AI Overviews, AI Mode, Claude, Grok, Copilot (3 at entry, you pick) | Not published | CSV export on every plan, GA4 on Pro, private API on Business | $59/mo | 3 days |
-| [Omnia](https://www.useomnia.com/) | Prompt analytics and a prioritized action backlog | ChatGPT, AI Overviews, AI Mode, Perplexity | Real browser simulations, refreshed daily | Not published | €79/mo | 14 days |
+| [Omnia](https://www.useomnia.com/) | Prompt analytics and a prioritized action backlog | ChatGPT, AI Overviews, AI Mode, Perplexity (Gemini and Claude on request) | Real browser simulations, refreshed daily | Not published | €69/mo | 7 days |
 | [Respona](https://respona.com/) | Closing the gap with done for you link outreach | ChatGPT, Perplexity, AI Overviews, Gemini, Claude, Copilot | Not published | Not published | $100 to $500 per placed link, no retainer | Not published |
 | [RadarKit](https://radarkit.ai/) | Localized answers by country and city | ChatGPT, AI Overviews, AI Mode, Gemini, Perplexity, Copilot | Real user 4G private proxies, 50+ countries, city level | API and MCP | $29/mo | 7 days |
-| [Authoritas](https://www.authoritas.com/) | Custom prompt universes across markets | ChatGPT, Gemini, Perplexity, Claude, DeepSeek, AI Overviews, Bing AI | Not published | Not published | $1,499/mo | Not published |
-| [Rankability AI Analyzer](https://www.rankability.com/products/ai-analyzer/) | Pairing tracking with content optimization | ChatGPT plus Google, Bing, DuckDuckGo and Brave | Not published | Alerts | $199/mo | Not published |
-| [SE Ranking AI Visibility Tracker](https://seranking.com/ai-visibility-tracker.html) | SEO teams that already use SE Ranking | ChatGPT, AI Mode, Gemini, Perplexity | Not published | Part of the SE Ranking platform | $103.20/mo | Not published |
+| [Authoritas](https://www.authoritas.com/) | Custom prompt universes across markets | ChatGPT, Gemini, Perplexity, Claude, DeepSeek, AI Overviews, Bing AI | Not published | Not published | £89/mo | 50 free credits |
+| [Rankability AI Analyzer](https://www.rankability.com/products/ai-analyzer/) | Pairing tracking with content optimization | ChatGPT, AI Mode, AI Overviews on Starter, more engines on higher plans | Not published | Alerts | $97/mo | 7 days |
+| [SE Ranking AI Visibility Tracker](https://seranking.com/ai-visibility-tracker.html) | SEO teams that already use SE Ranking | ChatGPT, AI Overviews, AI Mode, Gemini, Perplexity | Not published | Part of the SE Ranking platform | $103.20/mo, billed yearly | 14 days |
 | [Rankshift AI](https://rankshift.ai) | Multi model coverage and crawler analytics | ChatGPT, Gemini, AI Overviews, AI Mode, Copilot, Perplexity, Claude, Meta AI, Mistral | Not published | Looker Studio, BigQuery and Power BI | €69/mo | 30 days |
-| [Scrunch AI](https://scrunch.com/) | Enterprise monitoring with persona prompts | ChatGPT, Perplexity, AI Overviews, Copilot | Not published | Not published | $250/mo, monthly for brands, $500 for agencies | Not published |
+| [Scrunch AI](https://scrunch.com/) | Enterprise monitoring with persona prompts | ChatGPT, Perplexity, Gemini, AI Overviews, AI Mode, Bing AI Mode, Grok, Meta AI | Not published | Not published | $250/mo, monthly for brands, $500 for agencies | 7 days |
 <!-- TABLE:END -->
 
 ## Collection method changes the answer
@@ -91,7 +91,7 @@ Most vendors in the table do not publish their method. Treat that as a missing f
 
 ## Best AI Mode rank tracker, by what it can read
 
-Google AI Mode is a second answer surface with its own sources, so a ChatGPT tracker that stops at one engine leaves half the picture out. For the wider field beyond ChatGPT, see the comparison of [AEO tracking tools](https://aiclicks.io/blog/best-aeo-tracking-tools). Five of the nine tools list AI Mode as a tracked engine: AIclicks, Omnia, RadarKit, SE Ranking and Rankshift. Filter the table to just those with one command.
+Google AI Mode is a second answer surface with its own sources, so a ChatGPT tracker that stops at one engine leaves half the picture out. For the wider field beyond ChatGPT, see the comparison of [AEO tracking tools](https://aiclicks.io/blog/best-aeo-tracking-tools). Seven of the nine tools list AI Mode as a tracked engine: AIclicks, Omnia, RadarKit, Rankability, SE Ranking, Rankshift and Scrunch. Filter the table to just those with one command.
 
 ```bash
 node render_table.mjs --ai-mode
@@ -143,7 +143,7 @@ The sample is deliberately noisy. On a prompt with an overlap near 0.4, one day'
 It groups prompts into clusters, records which sources ChatGPT cites, and ties visibility to traffic through GA4. The entry plan is $59 a month with 30 tracked prompts, one website and three engines of your choice. The collection method is not published. Weak points: it is the newest name on the list, and teams new to prompt tracking spend the first week deciding on clusters. Fit: teams that want tracking and the next action in one place.
 ### 2. Omnia, tracking with a backlog
 
-Covers ChatGPT, AI Overviews, AI Mode and Perplexity from daily browser simulations, and turns citation sources into a ranked list of content to write. It also surfaces AI prompts with volume and difficulty scores. Weak points: the action features pay off only if someone has time to execute them, and pricing is in euros. Entry is €79 a month with a 14 day trial. Fit: growth teams that want a to do list rather than a chart.
+Covers ChatGPT, AI Overviews, AI Mode and Perplexity from daily browser simulations, and turns citation sources into a ranked list of content to write. It also surfaces AI prompts with volume and difficulty scores. Weak points: the action features pay off only if someone has time to execute them, and pricing is in euros. Entry is €69 a month with a 7 day trial. Fit: growth teams that want a to do list rather than a chart.
 
 ### 3. Respona, the one that runs the fix
 
@@ -155,15 +155,15 @@ The collection method is its pitch. Prompts run through real user 4G proxies, an
 
 ### 5. Authoritas, a custom prompt universe
 
-You define the prompt set, branded and unbranded, across languages and markets, and track sentiment and share of voice on top. It reads seven engines including DeepSeek and Bing AI. Weak points: setup takes real effort, and from $1,499 a month it is the most expensive entry here. Fit: multi market brands with a team to run it.
+You define the prompt set, branded and unbranded, across languages and markets, and track sentiment and share of voice on top. It reads seven engines including DeepSeek and Bing AI. Weak points: setup takes real effort, and usage is metered in credits. The self serve entry plan is £89 a month for 2,000 credits. Fit: multi market brands with a team to run it.
 
 ### 6. Rankability AI Analyzer, tracking beside editing
 
-Monitors mentions and citation changes, sends alerts, and recommends content fixes. Weak points: $199 a month at entry, and a learning curve. Fit: mid sized teams that already edit content in the same tool.
+Monitors mentions and citation changes, sends alerts, and recommends content fixes. Weak points: the $97 Starter plan reads three engines, Claude and Grok need Enterprise, and there is a learning curve. Fit: mid sized teams that already edit content in the same tool.
 
 ### 7. SE Ranking AI Visibility Tracker, a module, not a product
 
-Tracks ChatGPT, AI Mode, Gemini and Perplexity inside a broader SEO platform, from $103.20 a month. Weak points: depth is shallower than the dedicated tools. Fit: SEO teams that would rather not add a second login.
+Tracks ChatGPT, AI Mode, Gemini and Perplexity inside a broader SEO platform, from $103.20 a month billed yearly, which includes 25 daily prompts. Weak points: depth is shallower than the dedicated tools. Fit: SEO teams that would rather not add a second login.
 
 ### 8. Rankshift AI, the one with data exports
 
@@ -171,7 +171,7 @@ Nine engines, share of voice, sentiment, and crawler analytics that show which p
 
 ### 9. Scrunch AI, enterprise scale
 
-Competitive position tracking, persona based prompts, AI crawler monitoring and a site audit. Weak points: entry pricing, at $250 a month for brands and $500 for agencies, and it reads four engines. Fit: large teams with big prompt sets.
+Competitive position tracking, persona based prompts, AI crawler monitoring and a site audit. Weak points: entry pricing, at $250 a month for brands and $500 for agencies, and Claude is an Enterprise add on. Fit: large teams with big prompt sets.
 
 ## Picking one
 
@@ -199,7 +199,7 @@ The parsing is the small part and it is in `src/rank.mjs`. The hard part is coll
 
 ### Which tools track Google AI Mode?
 
-AIclicks, Omnia, RadarKit, SE Ranking and Rankshift list it. Run `node render_table.mjs --ai-mode` for the current set.
+AIclicks, Omnia, RadarKit, Rankability, SE Ranking, Rankshift and Scrunch list it. Run `node render_table.mjs --ai-mode` for the current set.
 
 ## Contributing
 

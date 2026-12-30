@@ -18,14 +18,14 @@
     "name": "Omnia",
     "url": "https://www.useomnia.com/",
     "bestFor": "Prompt analytics and a prioritized action backlog",
-    "engines": "ChatGPT, AI Overviews, AI Mode, Perplexity",
+    "engines": "ChatGPT, AI Overviews, AI Mode, Perplexity (Gemini and Claude on request)",
     "readsAiMode": true,
     "collection": "Real browser simulations, refreshed daily",
     "access": "Not published",
-    "price": 79,
+    "price": 69,
     "currency": "€",
     "billing": "monthly",
-    "trial": "14 days"
+    "trial": "7 days"
   },
   {
     "id": "respona",
@@ -64,38 +64,38 @@
     "readsAiMode": false,
     "collection": "Not published",
     "access": "Not published",
-    "price": 1499,
-    "currency": "$",
+    "price": 89,
+    "currency": "£",
     "billing": "monthly",
-    "trial": "Not published"
+    "trial": "50 free credits"
   },
   {
     "id": "rankability",
     "name": "Rankability AI Analyzer",
     "url": "https://www.rankability.com/products/ai-analyzer/",
     "bestFor": "Pairing tracking with content optimization",
-    "engines": "ChatGPT plus Google, Bing, DuckDuckGo and Brave",
-    "readsAiMode": false,
+    "engines": "ChatGPT, AI Mode, AI Overviews on Starter, more engines on higher plans",
+    "readsAiMode": true,
     "collection": "Not published",
     "access": "Alerts",
-    "price": 199,
+    "price": 97,
     "currency": "$",
     "billing": "monthly",
-    "trial": "Not published"
+    "trial": "7 days"
   },
   {
     "id": "seranking",
     "name": "SE Ranking AI Visibility Tracker",
     "url": "https://seranking.com/ai-visibility-tracker.html",
     "bestFor": "SEO teams that already use SE Ranking",
-    "engines": "ChatGPT, AI Mode, Gemini, Perplexity",
+    "engines": "ChatGPT, AI Overviews, AI Mode, Gemini, Perplexity",
     "readsAiMode": true,
     "collection": "Not published",
     "access": "Part of the SE Ranking platform",
     "price": 103.2,
     "currency": "$",
-    "billing": "monthly",
-    "trial": "Not published"
+    "billing": "billed yearly",
+    "trial": "14 days"
   },
   {
     "id": "rankshift",
@@ -116,13 +116,13 @@
     "name": "Scrunch AI",
     "url": "https://scrunch.com/",
     "bestFor": "Enterprise monitoring with persona prompts",
-    "engines": "ChatGPT, Perplexity, AI Overviews, Copilot",
-    "readsAiMode": false,
+    "engines": "ChatGPT, Perplexity, Gemini, AI Overviews, AI Mode, Bing AI Mode, Grok, Meta AI",
+    "readsAiMode": true,
     "collection": "Not published",
     "access": "Not published",
     "price": 250,
     "currency": "$",
     "billing": "monthly for brands, $500 for agencies",
-    "trial": "Not published"
+    "trial": "7 days"
   }
 ]
